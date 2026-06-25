@@ -7,7 +7,7 @@
 <meta name="description" content="PARADISE · Khu nghỉ dưỡng cao cấp bên bờ biển. A world of serenity." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
 <style>
   :root{
     --teal:#0e3d3a;
@@ -24,14 +24,20 @@
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
   body{
-    font-family:'Jost',sans-serif;
+    font-family:'Mulish',sans-serif;
     color:var(--ink);
     background:var(--bone);
-    font-weight:300;
-    line-height:1.65;
+    font-weight:400;
+    line-height:1.7;
+    letter-spacing:.005em;
     -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    text-rendering:optimizeLegibility;
   }
-  h1,h2,h3,.serif{font-family:'Cormorant Garamond',serif;font-weight:500;letter-spacing:.01em}
+  h1,h2,h3,.serif{
+    font-family:'Playfair Display',serif;font-weight:500;
+    letter-spacing:.004em;font-optical-sizing:auto;
+  }
   img{display:block;max-width:100%}
   a{color:inherit;text-decoration:none}
   .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
@@ -51,18 +57,18 @@
   }
   .brand{
     grid-column:2;text-align:center;
-    font-family:'Cormorant Garamond',serif;font-weight:600;
-    font-size:30px;letter-spacing:.42em;padding-left:.42em;color:var(--teal);
+    font-family:'Playfair Display',serif;font-weight:600;
+    font-size:29px;letter-spacing:.30em;padding-left:.30em;color:var(--teal);
     line-height:1;
   }
-  .brand small{display:block;font-family:'Jost';font-size:9px;letter-spacing:.34em;
+  .brand small{display:block;font-family:'Mulish';font-size:9px;letter-spacing:.36em;font-weight:500;
     text-transform:uppercase;color:var(--muted);font-weight:400;margin-top:4px;padding-left:.34em}
 
   /* menu (left) */
   .menu{position:relative;justify-self:start}
   .menu-btn{
     display:inline-flex;align-items:center;gap:10px;background:none;border:none;
-    cursor:pointer;font-family:'Jost';font-size:13px;letter-spacing:.18em;
+    cursor:pointer;font-family:'Mulish';font-size:13px;letter-spacing:.18em;
     text-transform:uppercase;color:var(--ink);font-weight:400;padding:8px 4px;
   }
   .menu-btn .ic{display:flex;flex-direction:column;gap:4px}
@@ -81,14 +87,14 @@
     display:flex;align-items:baseline;gap:12px;padding:13px 16px;border-radius:10px;
     font-size:15px;color:var(--ink);transition:.2s;
   }
-  .menu-panel a .n{font-family:'Cormorant Garamond',serif;color:var(--accent);font-size:15px;width:22px}
+  .menu-panel a .n{font-family:'Playfair Display',serif;color:var(--accent);font-size:15px;width:22px}
   .menu-panel a:hover{background:var(--bone);padding-left:22px}
 
   /* lang (right) */
   .lang{justify-self:end;display:inline-flex;align-items:center;border:1px solid var(--line);
     border-radius:999px;overflow:hidden}
   .lang button{
-    background:none;border:none;cursor:pointer;font-family:'Jost';font-size:12px;
+    background:none;border:none;cursor:pointer;font-family:'Mulish';font-size:12px;
     letter-spacing:.12em;padding:8px 15px;color:var(--muted);font-weight:400;transition:.25s;
   }
   .lang button.active{background:var(--teal);color:#fff}
@@ -109,7 +115,7 @@
     color:rgba(255,255,255,.92)}
   .btn{
     display:inline-flex;align-items:center;gap:10px;cursor:pointer;border:none;
-    font-family:'Jost';font-size:13.5px;letter-spacing:.18em;text-transform:uppercase;
+    font-family:'Mulish';font-size:13.5px;letter-spacing:.18em;text-transform:uppercase;
     padding:16px 34px;border-radius:999px;transition:.28s;font-weight:500;
   }
   .btn-primary{background:var(--accent);color:#1d1404}
@@ -174,13 +180,13 @@
   .cinfo .row .k{width:46px;height:46px;border:1px solid rgba(255,255,255,.25);border-radius:50%;
     display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--accent)}
   .cinfo .lbl{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.55);margin-bottom:4px}
-  .cinfo .val{font-size:18px;font-family:'Cormorant Garamond',serif}
+  .cinfo .val{font-size:18px;font-family:'Playfair Display',serif}
   form{display:grid;gap:16px}
   .frow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
   label{display:block;font-size:12px;letter-spacing:.06em;color:rgba(255,255,255,.75);margin-bottom:7px}
   input,textarea,select{
     width:100%;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.22);
-    border-radius:10px;padding:13px 15px;color:#fff;font-family:'Jost';font-size:14.5px;font-weight:300;
+    border-radius:10px;padding:13px 15px;color:#fff;font-family:'Mulish';font-size:14.5px;font-weight:300;
   }
   input::placeholder,textarea::placeholder{color:rgba(255,255,255,.4)}
   input:focus,textarea:focus,select:focus{outline:none;border-color:var(--accent);background:rgba(255,255,255,.1)}
@@ -188,7 +194,7 @@
   .form-msg{font-size:13.5px;color:#e7d9b8;min-height:18px}
   footer{background:var(--teal-dark);color:rgba(255,255,255,.55);text-align:center;
     padding:34px 0;border-top:1px solid rgba(255,255,255,.12);font-size:13px;letter-spacing:.04em}
-  footer .fb{font-family:'Cormorant Garamond',serif;font-size:20px;letter-spacing:.3em;color:#fff;
+  footer .fb{font-family:'Playfair Display',serif;font-size:20px;letter-spacing:.3em;color:#fff;
     padding-left:.3em;margin-bottom:8px}
 
   /* reveal */
